@@ -1,0 +1,1185 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suhendro Purnomo | IT Professional & Visual Storyteller</title>
+
+    <!-- Tailwind CDN (config diset di js/main.js sebelum DOMContentLoaded) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-dark antialiased">
+    <!-- PARTICLES -->
+    <div
+      id="particles"
+      class="fixed inset-0 overflow-hidden pointer-events-none z-0"
+    ></div>
+
+    <!-- ═══════════════════════════════════════
+         NAV
+    ════════════════════════════════════════ -->
+    <nav
+      class="fixed top-0 w-full z-50 transition-all duration-300"
+      id="navbar"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex-shrink-0 flex items-center gap-2">
+            <div
+              class="w-8 h-8 rounded-lg bg-primary/10 border border-primary/30 flex items-center justify-center"
+            >
+              <span class="text-primary font-bold text-sm font-display"
+                >SP</span
+              >
+            </div>
+            <span
+              class="text-white font-display font-semibold text-sm hidden sm:block"
+              >Suhendro<span class="text-primary">.</span></span
+            >
+          </div>
+          <div class="hidden md:flex items-center gap-1">
+            <a
+              href="#home"
+              class="nav-link text-gray-400 hover:text-primary px-4 py-2 text-sm transition-colors"
+              >Home</a
+            >
+            <a
+              href="#about"
+              class="nav-link text-gray-400 hover:text-primary px-4 py-2 text-sm transition-colors"
+              >Tentang</a
+            >
+            <a
+              href="#skills"
+              class="nav-link text-gray-400 hover:text-primary px-4 py-2 text-sm transition-colors"
+              >Keahlian</a
+            >
+            <a
+              href="#experience"
+              class="nav-link text-gray-400 hover:text-primary px-4 py-2 text-sm transition-colors"
+              >Pengalaman</a
+            >
+            <a
+              href="#creativity"
+              class="nav-link text-gray-400 hover:text-primary px-4 py-2 text-sm transition-colors"
+              >Kreatif</a
+            >
+            <a
+              href="#contact"
+              class="ml-4 bg-primary text-dark px-5 py-2 rounded-full text-sm font-semibold hover:bg-white transition-all duration-300 hover:scale-105"
+            >
+              Kontak
+            </a>
+          </div>
+          <button
+            class="md:hidden text-gray-400 hover:text-primary"
+            id="menu-btn"
+          >
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile menu -->
+      <div id="mobile-menu" class="md:hidden glass border-t border-gray-800">
+        <div class="px-4 py-4 space-y-2">
+          <a
+            href="#home"
+            class="block text-gray-300 hover:text-primary py-2 text-sm"
+            onclick="closeMobileMenu()"
+            >Home</a
+          >
+          <a
+            href="#about"
+            class="block text-gray-300 hover:text-primary py-2 text-sm"
+            onclick="closeMobileMenu()"
+            >Tentang</a
+          >
+          <a
+            href="#skills"
+            class="block text-gray-300 hover:text-primary py-2 text-sm"
+            onclick="closeMobileMenu()"
+            >Keahlian</a
+          >
+          <a
+            href="#experience"
+            class="block text-gray-300 hover:text-primary py-2 text-sm"
+            onclick="closeMobileMenu()"
+            >Pengalaman</a
+          >
+          <a
+            href="#creativity"
+            class="block text-gray-300 hover:text-primary py-2 text-sm"
+            onclick="closeMobileMenu()"
+            >Kreatif</a
+          >
+          <a
+            href="#contact"
+            class="block text-primary font-semibold py-2 text-sm"
+            onclick="closeMobileMenu()"
+            >Kontak</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════
+         HERO
+    ════════════════════════════════════════ -->
+    <section
+      id="home"
+      class="relative min-h-screen flex items-center justify-center overflow-hidden grid-bg"
+    >
+      <div class="scan-line"></div>
+
+      <div
+        class="absolute inset-0 flex items-center justify-center pointer-events-none"
+      >
+        <div
+          class="w-[700px] h-[700px] rounded-full"
+          style="
+            background: radial-gradient(
+              circle,
+              rgba(56, 189, 248, 0.08) 0%,
+              transparent 70%
+            );
+          "
+        ></div>
+      </div>
+
+      <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
+        <div
+          class="inline-flex items-center gap-2 mb-8 px-4 py-2 rounded-full border border-primary/20 bg-primary/5 text-primary text-sm animate-fade-up"
+          style="animation-delay: 0.2s; opacity: 0"
+        >
+          <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+          Available for opportunities · Jakarta, Indonesia
+        </div>
+        <h1
+          class="font-display text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 animate-fade-up"
+          style="animation-delay: 0.4s; opacity: 0"
+        >
+          Suhendro<br /><span class="gradient-text">Purnomo</span>
+        </h1>
+        <p
+          class="text-secondary text-lg md:text-xl max-w-2xl mx-auto mb-4 leading-relaxed animate-fade-up"
+          style="animation-delay: 0.6s; opacity: 0"
+        >
+          Building Robust Networks · Developing Scalable Code
+        </p>
+        <p
+          class="text-secondary text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed animate-fade-up"
+          style="animation-delay: 0.7s; opacity: 0"
+        >
+          Capturing Moments <span class="text-primary">through the Lens</span>
+        </p>
+        <div
+          class="flex flex-col sm:flex-row justify-center gap-4 mb-16 animate-fade-up"
+          style="animation-delay: 0.9s; opacity: 0"
+        >
+          <a
+            href="#about"
+            class="inline-flex items-center justify-center gap-2 bg-primary text-dark px-8 py-3.5 rounded-full font-semibold text-sm hover:bg-white transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-primary/20"
+          >
+            <i class="fas fa-user"></i> Pelajari Profil Saya
+          </a>
+          <a
+            href="#contact"
+            class="inline-flex items-center justify-center gap-2 border border-primary/40 text-primary px-8 py-3.5 rounded-full font-semibold text-sm hover:bg-primary/10 transition-all duration-300"
+          >
+            <i class="fas fa-paper-plane"></i> Hubungi Saya
+          </a>
+        </div>
+        <div
+          class="grid grid-cols-3 gap-4 max-w-md mx-auto animate-fade-up"
+          style="animation-delay: 1.1s; opacity: 0"
+        >
+          <div class="text-center">
+            <div class="text-3xl font-bold text-white font-display">6+</div>
+            <div class="text-xs text-secondary mt-1">Tahun Pengalaman</div>
+          </div>
+          <div class="text-center border-x border-gray-800">
+            <div class="text-3xl font-bold text-white font-display">6</div>
+            <div class="text-xs text-secondary mt-1">Sertifikasi</div>
+          </div>
+          <div class="text-center">
+            <div class="text-3xl font-bold text-white font-display">10+</div>
+            <div class="text-xs text-secondary mt-1">Teknologi</div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-gray-500 text-xs"
+      >
+        <span>Scroll</span>
+        <div
+          class="w-px h-8 bg-gradient-to-b from-gray-500 to-transparent animate-bounce"
+        ></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         ABOUT
+    ════════════════════════════════════════ -->
+    <section id="about" class="py-28 relative" style="background: #060b16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+          <!-- Foto profil -->
+          <div class="reveal">
+            <div class="relative">
+              <div
+                class="absolute -inset-4 rounded-3xl border border-primary/10"
+              ></div>
+              <div
+                class="absolute -inset-8 rounded-3xl border border-primary/05"
+              ></div>
+              <div
+                class="relative rounded-3xl overflow-hidden aspect-square bg-gray-900 border border-gray-800"
+              >
+                <!--
+                                GANTI SRC BERIKUT dengan path foto profil Anda:
+                                Contoh: src="assets/images/profile.jpg"
+                            -->
+                <img
+                  src="assets/images/profile.jpg"
+                  alt="Suhendro Purnomo"
+                  class="w-full h-full object-cover object-center"
+                  onerror="
+                    this.style.display = 'none';
+                    document.getElementById('profile-fallback').style.display =
+                      'flex';
+                  "
+                />
+                <!-- Fallback jika foto belum ada -->
+                <div
+                  id="profile-fallback"
+                  class="absolute inset-0 flex-col items-center justify-center text-center hidden"
+                >
+                  <div
+                    class="w-40 h-40 rounded-full bg-gradient-to-br from-primary/20 to-purple-500/20 border border-primary/30 flex items-center justify-center mx-auto mb-6"
+                  >
+                    <span class="font-display text-6xl font-bold text-primary"
+                      >SP</span
+                    >
+                  </div>
+                  <p class="text-secondary text-sm">
+                    Tambahkan foto di assets/images/profile.jpg
+                  </p>
+                </div>
+                <!-- Corner accents -->
+                <div
+                  class="absolute top-4 left-4 w-6 h-6 border-t-2 border-l-2 border-primary/40 rounded-tl-sm"
+                ></div>
+                <div
+                  class="absolute top-4 right-4 w-6 h-6 border-t-2 border-r-2 border-primary/40 rounded-tr-sm"
+                ></div>
+                <div
+                  class="absolute bottom-4 left-4 w-6 h-6 border-b-2 border-l-2 border-primary/40 rounded-bl-sm"
+                ></div>
+                <div
+                  class="absolute bottom-4 right-4 w-6 h-6 border-b-2 border-r-2 border-primary/40 rounded-br-sm"
+                ></div>
+              </div>
+              <div
+                class="absolute -bottom-5 -right-5 glass px-4 py-2.5 rounded-xl border border-primary/20"
+              >
+                <div class="flex items-center gap-2">
+                  <i class="fas fa-location-dot text-primary text-xs"></i>
+                  <span class="text-gray-300 text-xs">Jakarta, Indonesia</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Teks profil -->
+          <div class="reveal" style="transition-delay: 0.2s">
+            <p
+              class="text-primary font-medium text-sm mb-3 tracking-widest uppercase"
+            >
+              Profil Profesional
+            </p>
+            <h2
+              class="font-display text-4xl md:text-5xl font-bold text-white mb-6 leading-tight"
+            >
+              Integrasi Jaringan, Kode &amp;
+              <span class="gradient-text">Visual.</span>
+            </h2>
+            <p class="text-secondary text-base leading-relaxed mb-5">
+              Profesional IT dengan lebih dari
+              <span class="text-white font-semibold">6 tahun pengalaman</span>
+              di bidang administrasi jaringan, pengembangan aplikasi, dan
+              keamanan sistem. Berorientasi pada solusi dan efisiensi dalam
+              membangun sistem digital yang andal.
+            </p>
+            <p class="text-secondary text-base leading-relaxed mb-8">
+              Kombinasi kekuatan teknis
+              <span class="text-primary">(Network &amp; Development)</span>
+              serta visual
+              <span class="text-primary">(Fotografi &amp; Desain)</span>
+              menjadikan saya aset bagi transformasi digital modern yang
+              berdampak.
+            </p>
+            <div class="grid grid-cols-2 gap-4 mb-8">
+              <div class="cert-item">
+                <p class="text-xs text-secondary mb-1">Pendidikan Terakhir</p>
+                <p class="text-white text-sm font-medium">
+                  S1 Teknik Informatika
+                </p>
+                <p class="text-primary text-xs">Universitas Nusa Mandiri</p>
+              </div>
+              <div class="cert-item">
+                <p class="text-xs text-secondary mb-1">Posisi Saat Ini</p>
+                <p class="text-white text-sm font-medium">
+                  IT Programmer Analyst
+                </p>
+                <p class="text-primary text-xs">PT Marga Sadhya Swasti</p>
+              </div>
+            </div>
+            <a
+              href="https://drive.google.com/uc?export=download&id=1r5vU1SGUS36fTwUHJFst8shHzzASDIQT"
+              target="_blank"
+              download="CV_Suhendro_Purnomo.pdf"
+              class="inline-flex items-center gap-3 bg-primary/10 hover:bg-primary/20 border border-primary/30 text-primary px-6 py-3 rounded-xl text-sm font-medium transition-all duration-300 hover:scale-105"
+            >
+              <i class="fas fa-download"></i> Unduh Resume (PDF)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SKILLS
+    ════════════════════════════════════════ -->
+    <section id="skills" class="py-28 relative grid-bg">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 reveal">
+          <p
+            class="text-primary font-medium text-sm mb-3 tracking-widest uppercase"
+          >
+            Keahlian Inti
+          </p>
+          <h2 class="font-display text-4xl md:text-5xl font-bold text-white">
+            Technology Stack <span class="gradient-text">&amp; Tools</span>
+          </h2>
+          <p class="text-secondary mt-4 max-w-xl mx-auto text-sm">
+            Spektrum teknologi yang saya kuasai — dari backend web hingga
+            infrastruktur jaringan enterprise.
+          </p>
+        </div>
+
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-8 reveal"
+          style="transition-delay: 0.1s"
+        >
+          <div
+            class="glow-card glass rounded-2xl p-6 border border-gray-800 hover:border-primary/30"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-5"
+            >
+              <i class="fas fa-code text-primary text-xl"></i>
+            </div>
+            <h4 class="font-display text-lg font-semibold text-white mb-3">
+              Web Backend
+            </h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="tech-badge">PHP Native</span>
+              <span class="tech-badge">Laravel</span>
+              <span class="tech-badge">CodeIgniter</span>
+              <span class="tech-badge">Python</span>
+            </div>
+          </div>
+          <div
+            class="glow-card glass rounded-2xl p-6 border border-gray-800 hover:border-primary/30"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center mb-5"
+            >
+              <i class="fas fa-mobile-screen text-purple-400 text-xl"></i>
+            </div>
+            <h4 class="font-display text-lg font-semibold text-white mb-3">
+              Mobile &amp; Frontend
+            </h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="tech-badge">Flutter</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">HTML5</span>
+              <span class="tech-badge">CSS3</span>
+            </div>
+          </div>
+          <div
+            class="glow-card glass rounded-2xl p-6 border border-gray-800 hover:border-primary/30"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-green-500/10 border border-green-500/20 flex items-center justify-center mb-5"
+            >
+              <i class="fas fa-database text-green-400 text-xl"></i>
+            </div>
+            <h4 class="font-display text-lg font-semibold text-white mb-3">
+              Database
+            </h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="tech-badge">MySQL</span>
+              <span class="tech-badge">PostgreSQL</span>
+              <span class="tech-badge">SQL Server</span>
+            </div>
+          </div>
+          <div
+            class="glow-card glass rounded-2xl p-6 border border-gray-800 hover:border-primary/30"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center mb-5"
+            >
+              <i class="fas fa-network-wired text-amber-400 text-xl"></i>
+            </div>
+            <h4 class="font-display text-lg font-semibold text-white mb-3">
+              Infrastructure
+            </h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="tech-badge">Mikrotik</span>
+              <span class="tech-badge">Cisco</span>
+              <span class="tech-badge">VPN · VLAN</span>
+              <span class="tech-badge">Firewall</span>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="grid grid-cols-1 sm:grid-cols-3 gap-5 reveal"
+          style="transition-delay: 0.2s"
+        >
+          <div
+            class="glow-card glass rounded-2xl p-6 border border-gray-800 hover:border-primary/30"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-red-500/10 border border-red-500/20 flex items-center justify-center mb-5"
+            >
+              <i class="fas fa-shield-halved text-red-400 text-xl"></i>
+            </div>
+            <h4 class="font-display text-lg font-semibold text-white mb-3">
+              Keamanan
+            </h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="tech-badge">Cyber Security</span>
+              <span class="tech-badge">Network Security</span>
+              <span class="tech-badge">XSS Defense</span>
+              <span class="tech-badge">AWS Security</span>
+            </div>
+          </div>
+          <div
+            class="glow-card glass rounded-2xl p-6 border border-gray-800 hover:border-primary/30"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-teal-500/10 border border-teal-500/20 flex items-center justify-center mb-5"
+            >
+              <i class="fas fa-server text-teal-400 text-xl"></i>
+            </div>
+            <h4 class="font-display text-lg font-semibold text-white mb-3">
+              DevOps &amp; Infra
+            </h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="tech-badge">VPS Management</span>
+              <span class="tech-badge">DNS · Mail Server</span>
+              <span class="tech-badge">Backup &amp; Recovery</span>
+            </div>
+          </div>
+          <div
+            class="glow-card glass rounded-2xl p-6 border border-gray-800 hover:border-primary/30"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-pink-500/10 border border-pink-500/20 flex items-center justify-center mb-5"
+            >
+              <i class="fas fa-palette text-pink-400 text-xl"></i>
+            </div>
+            <h4 class="font-display text-lg font-semibold text-white mb-3">
+              Creative
+            </h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="tech-badge">Fotografi</span>
+              <span class="tech-badge">Desain Grafis</span>
+              <span class="tech-badge">Branding</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         EXPERIENCE
+    ════════════════════════════════════════ -->
+    <section id="experience" class="py-28 relative" style="background: #060b16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 reveal">
+          <p
+            class="text-primary font-medium text-sm mb-3 tracking-widest uppercase"
+          >
+            Riwayat Karir
+          </p>
+          <h2 class="font-display text-4xl md:text-5xl font-bold text-white">
+            Pengalaman <span class="gradient-text">Profesional</span>
+          </h2>
+        </div>
+
+        <div class="relative">
+          <div
+            class="hidden md:block absolute left-8 top-0 bottom-0 w-px bg-gradient-to-b from-primary/60 via-gray-700 to-transparent"
+          ></div>
+          <div class="space-y-8">
+            <!-- 1 -->
+            <div class="reveal relative flex gap-6 md:gap-10">
+              <div class="flex-shrink-0">
+                <div
+                  class="w-10 h-10 md:w-16 md:h-16 rounded-full bg-primary/10 border-2 border-primary flex items-center justify-center z-10"
+                >
+                  <i class="fas fa-code text-primary text-sm md:text-base"></i>
+                </div>
+              </div>
+              <div class="flex-1 pb-2">
+                <div class="mb-3">
+                  <span
+                    class="inline-flex items-center gap-2 text-primary text-xs font-medium bg-primary/10 px-3 py-1 rounded-full border border-primary/20"
+                  >
+                    <span
+                      class="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse"
+                    ></span>
+                    Sep 2025 – Sekarang
+                  </span>
+                </div>
+                <div
+                  class="glow-card glass rounded-2xl p-5 md:p-6 border border-primary/20 hover:border-primary/40"
+                >
+                  <h4
+                    class="font-display text-lg md:text-xl font-bold text-white mb-1"
+                  >
+                    IT Programmer Analyst
+                  </h4>
+                  <p class="text-primary text-sm mb-4">
+                    PT Marga Sadhya Swasti · Jakarta Utara
+                  </p>
+                  <ul class="space-y-2 text-secondary text-sm">
+                    <li class="flex items-start gap-2">
+                      <span class="text-primary mt-1 flex-shrink-0">›</span
+                      >Pengembangan &amp; pemeliharaan aplikasi web (PHP, C#,
+                      HTML5, JS)
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="text-primary mt-1 flex-shrink-0">›</span
+                      >Debugging, optimasi performa, dan SQL query execution
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="text-primary mt-1 flex-shrink-0">›</span
+                      >Desain UI/UX intuitif dan arsitektur sistem scalable
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="text-primary mt-1 flex-shrink-0">›</span
+                      >Dokumentasi teknis &amp; pelatihan end-user
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2 -->
+            <div
+              class="reveal relative flex gap-6 md:gap-10"
+              style="transition-delay: 0.15s"
+            >
+              <div class="flex-shrink-0">
+                <div
+                  class="w-10 h-10 md:w-16 md:h-16 rounded-full bg-gray-800 border-2 border-gray-600 flex items-center justify-center z-10"
+                >
+                  <i
+                    class="fas fa-network-wired text-gray-400 text-sm md:text-base"
+                  ></i>
+                </div>
+              </div>
+              <div class="flex-1 pb-2">
+                <div class="mb-3">
+                  <span
+                    class="inline-flex items-center gap-2 text-secondary text-xs font-medium bg-gray-800 px-3 py-1 rounded-full border border-gray-700"
+                    >Nov 2024 – Agu 2025</span
+                  >
+                </div>
+                <div
+                  class="glow-card glass rounded-2xl p-5 md:p-6 border border-gray-700/50 hover:border-primary/30"
+                >
+                  <h4
+                    class="font-display text-lg md:text-xl font-bold text-white mb-1"
+                  >
+                    IT Staff
+                  </h4>
+                  <p class="text-primary text-sm mb-4">
+                    PT. Sumber Rezeki · Jakarta Utara
+                  </p>
+                  <ul class="space-y-2 text-secondary text-sm">
+                    <li class="flex items-start gap-2">
+                      <span class="text-primary mt-1 flex-shrink-0">›</span
+                      >Kelola infrastruktur jaringan, server, 4 VPS terpisah
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="text-primary mt-1 flex-shrink-0">›</span
+                      >Desain jaringan Mikrotik 6 cabang: VLAN, VPN, Firewall
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="text-primary mt-1 flex-shrink-0">›</span
+                      >Pengembangan aplikasi internal &amp; dashboard analitik
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="text-primary mt-1 flex-shrink-0">›</span
+                      >Arsitektur CCTV IP, PABX, dan keamanan jaringan
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3 -->
+            <div
+              class="reveal relative flex gap-6 md:gap-10"
+              style="transition-delay: 0.3s"
+            >
+              <div class="flex-shrink-0">
+                <div
+                  class="w-10 h-10 md:w-16 md:h-16 rounded-full bg-gray-800 border-2 border-gray-600 flex items-center justify-center z-10"
+                >
+                  <i
+                    class="fas fa-display text-gray-400 text-sm md:text-base"
+                  ></i>
+                </div>
+              </div>
+              <div class="flex-1 pb-2">
+                <div class="mb-3">
+                  <span
+                    class="inline-flex items-center gap-2 text-secondary text-xs font-medium bg-gray-800 px-3 py-1 rounded-full border border-gray-700"
+                    >Okt 2018 – Nov 2024</span
+                  >
+                </div>
+                <div
+                  class="glow-card glass rounded-2xl p-5 md:p-6 border border-gray-700/50 hover:border-primary/30"
+                >
+                  <h4
+                    class="font-display text-lg md:text-xl font-bold text-white mb-1"
+                  >
+                    Staff Control Room
+                  </h4>
+                  <p class="text-primary text-sm mb-4">
+                    PT. Marga Sadhya Swasti · Jakarta Utara
+                  </p>
+                  <ul class="space-y-2 text-secondary text-sm">
+                    <li class="flex items-start gap-2">
+                      <span class="text-primary mt-1 flex-shrink-0">›</span
+                      >Monitoring real-time BAS: alarm, lift, paging, CCTV
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="text-primary mt-1 flex-shrink-0">›</span
+                      >Instalasi &amp; pemeliharaan jaringan gedung
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="text-primary mt-1 flex-shrink-0">›</span
+                      >Dokumentasi &amp; pelaporan insiden teknis terstruktur
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4 -->
+            <div
+              class="reveal relative flex gap-6 md:gap-10"
+              style="transition-delay: 0.45s"
+            >
+              <div class="flex-shrink-0">
+                <div
+                  class="w-10 h-10 md:w-16 md:h-16 rounded-full bg-gray-800 border-2 border-gray-700 flex items-center justify-center z-10"
+                >
+                  <i
+                    class="fas fa-wrench text-gray-500 text-sm md:text-base"
+                  ></i>
+                </div>
+              </div>
+              <div class="flex-1">
+                <div class="mb-3">
+                  <span
+                    class="inline-flex items-center gap-2 text-secondary text-xs font-medium bg-gray-800 px-3 py-1 rounded-full border border-gray-700"
+                    >Sep 2018</span
+                  >
+                </div>
+                <div
+                  class="glow-card glass rounded-2xl p-5 md:p-6 border border-gray-700/50 hover:border-primary/30"
+                >
+                  <h4
+                    class="font-display text-lg md:text-xl font-bold text-white mb-1"
+                  >
+                    Teknisi Instalasi Software
+                  </h4>
+                  <p class="text-primary text-sm mb-4">
+                    PT. Data System Solusi Indo · Jakarta Pusat
+                  </p>
+                  <p class="text-secondary text-sm">
+                    Instalasi Trend Micro di Gedung DPR RI, konfigurasi
+                    endpoint, troubleshooting, dan inventarisasi IP seluruh
+                    perangkat.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         EDUCATION & CERTS
+    ════════════════════════════════════════ -->
+    <section class="py-28 relative grid-bg">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-12">
+          <!-- Pendidikan -->
+          <div class="reveal">
+            <div class="flex items-center gap-3 mb-8">
+              <div class="w-1 h-8 rounded-full bg-primary"></div>
+              <h2 class="font-display text-3xl font-bold text-white">
+                Pendidikan
+              </h2>
+            </div>
+            <div class="space-y-4">
+              <div
+                class="glow-card glass rounded-2xl p-6 border border-gray-800 hover:border-primary/30"
+              >
+                <div class="flex items-start justify-between mb-3">
+                  <div>
+                    <p class="text-primary text-sm font-medium mb-1">
+                      2021 – 2022
+                    </p>
+                    <h4 class="font-display text-xl font-bold text-white">
+                      S1 Teknik Informatika
+                    </h4>
+                    <p class="text-secondary text-sm">
+                      Universitas Nusa Mandiri · DKI Jakarta
+                    </p>
+                  </div>
+                  <span
+                    class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded-lg border border-gray-700 flex-shrink-0"
+                    >S1</span
+                  >
+                </div>
+              </div>
+              <div
+                class="glow-card glass rounded-2xl p-6 border border-gray-800 hover:border-primary/30"
+              >
+                <div class="flex items-start justify-between">
+                  <div>
+                    <p class="text-primary text-sm font-medium mb-1">
+                      2017 – 2021
+                    </p>
+                    <h4 class="font-display text-xl font-bold text-white">
+                      D3 Teknik Komputer
+                    </h4>
+                    <p class="text-secondary text-sm">UBSI · DKI Jakarta</p>
+                  </div>
+                  <span
+                    class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded-lg border border-gray-700 flex-shrink-0"
+                    >D3</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sertifikasi -->
+          <div class="reveal" style="transition-delay: 0.15s">
+            <div class="flex items-center gap-3 mb-8">
+              <div class="w-1 h-8 rounded-full bg-primary"></div>
+              <h2 class="font-display text-3xl font-bold text-white">
+                Sertifikasi
+              </h2>
+            </div>
+            <div class="space-y-3">
+              <div
+                class="glass rounded-2xl p-5 border border-yellow-400/20 bg-yellow-400/5 flex items-center gap-4 mb-5"
+              >
+                <div
+                  class="w-11 h-11 rounded-xl bg-yellow-400/10 border border-yellow-400/20 flex items-center justify-center flex-shrink-0"
+                >
+                  <i class="fas fa-trophy text-yellow-400"></i>
+                </div>
+                <div>
+                  <p class="text-white font-semibold text-sm">
+                    Juara 1 Fotografi Nasional
+                  </p>
+                  <p class="text-yellow-400/70 text-xs">IPB · 2020</p>
+                </div>
+              </div>
+              <div class="cert-item flex items-start gap-4">
+                <i
+                  class="fas fa-certificate text-primary mt-0.5 flex-shrink-0"
+                ></i>
+                <div>
+                  <p class="text-white text-sm font-medium">
+                    CCNA Routing &amp; Switching
+                  </p>
+                  <p class="text-secondary text-xs">UBSI · Jan 2022</p>
+                </div>
+              </div>
+              <div class="cert-item flex items-start gap-4">
+                <i
+                  class="fas fa-certificate text-primary mt-0.5 flex-shrink-0"
+                ></i>
+                <div>
+                  <p class="text-white text-sm font-medium">
+                    The Cyber Security
+                  </p>
+                  <p class="text-secondary text-xs">Udemy · Jan 2022</p>
+                </div>
+              </div>
+              <div class="cert-item flex items-start gap-4">
+                <i
+                  class="fas fa-certificate text-primary mt-0.5 flex-shrink-0"
+                ></i>
+                <div>
+                  <p class="text-white text-sm font-medium">
+                    IT Specification Basics for New Developers
+                  </p>
+                  <p class="text-secondary text-xs">LFD141 · Jan 2025</p>
+                </div>
+              </div>
+              <div class="cert-item flex items-start gap-4">
+                <i
+                  class="fas fa-certificate text-primary mt-0.5 flex-shrink-0"
+                ></i>
+                <div>
+                  <p class="text-white text-sm font-medium">
+                    Security for Software Development Managers
+                  </p>
+                  <p class="text-secondary text-xs">LFD125 · Jan 2025</p>
+                </div>
+              </div>
+              <div class="cert-item flex items-start gap-4">
+                <i
+                  class="fas fa-certificate text-primary mt-0.5 flex-shrink-0"
+                ></i>
+                <div>
+                  <p class="text-white text-sm font-medium">
+                    XSS Exploits and Defenses
+                  </p>
+                  <p class="text-secondary text-xs">LFEL1010 · Okt 2025</p>
+                </div>
+              </div>
+              <div class="cert-item flex items-start gap-4">
+                <i
+                  class="fas fa-certificate text-primary mt-0.5 flex-shrink-0"
+                ></i>
+                <div>
+                  <p class="text-white text-sm font-medium">
+                    AWS Security Fundamentals Second Edition
+                  </p>
+                  <p class="text-secondary text-xs">
+                    AWS Training &amp; Certification · Okt 2025
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         CREATIVE / HOBBIES
+    ════════════════════════════════════════ -->
+    <section id="creativity" class="py-28 relative" style="background: #060b16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 reveal">
+          <p
+            class="text-primary font-medium text-sm mb-3 tracking-widest uppercase"
+          >
+            The Creative Side
+          </p>
+          <h2 class="font-display text-4xl md:text-5xl font-bold text-white">
+            Sisi Kreatif <span class="gradient-text">&amp; Hobi</span>
+          </h2>
+          <p class="text-secondary mt-4 max-w-2xl mx-auto text-sm">
+            Teknologi dan visual adalah dua hal yang saling melengkapi —
+            ekspresi kreativitas yang berbeda namun bersinergis.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- Fotografi -->
+          <div class="md:col-span-2 reveal">
+            <div
+              class="glow-card glass rounded-3xl p-8 border border-gray-800 hover:border-primary/30 h-full"
+            >
+              <div class="flex items-center gap-4 mb-6">
+                <div
+                  class="w-14 h-14 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center"
+                >
+                  <i class="fas fa-camera-retro text-primary text-2xl"></i>
+                </div>
+                <div>
+                  <h4 class="font-display text-2xl font-bold text-white">
+                    Fotografi
+                  </h4>
+                  <p class="text-primary text-sm">
+                    Juara 1 Nasional · Founder @satusphotograph
+                  </p>
+                </div>
+              </div>
+              <p class="text-secondary mb-6 text-sm leading-relaxed">
+                Sebagai pemenang
+                <span class="text-white font-medium"
+                  >Juara 1 Fotografi Nasional di IPB (2020)</span
+                >
+                dan Founder @satusphotograph (vendor fotografi pernikahan aktif
+                sejak 2018), saya menggunakan lensa untuk menangkap cerita
+                dengan presisi.
+              </p>
+
+              <div class="grid grid-cols-2 gap-3">
+                <!-- foto1 -->
+                <a
+                  href="https://unsplash.com/photos/woman-in-black-long-sleeve-shirt-and-black-pants-wearing-black-headphones-K_oaiOEykYI"
+                  target="_blank"
+                  class="block overflow-hidden rounded-xl aspect-square relative group"
+                >
+                  <img
+                    src="assets/images/foto1.jpg"
+                    alt="Foto karya Suhendro @satusphotograph"
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  />
+                  <div
+                    class="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-all duration-300 flex items-center justify-center"
+                  >
+                    <i
+                      class="fas fa-arrow-up-right-from-square text-white opacity-0 group-hover:opacity-100 transition-opacity"
+                    ></i>
+                  </div>
+                </a>
+
+                <!-- foto2 -->
+                <a
+                  href="https://unsplash.com/photos/a-woman-with-a-cell-phone-on-her-head--pz4fjJxUGA"
+                  target="_blank"
+                  class="block overflow-hidden rounded-xl aspect-square relative group"
+                >
+                  <img
+                    src="assets/images/foto2.jpg"
+                    alt="Foto karya Suhendro @satusphotograph"
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  />
+                  <div
+                    class="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-all duration-300 flex items-center justify-center"
+                  >
+                    <i
+                      class="fas fa-arrow-up-right-from-square text-white opacity-0 group-hover:opacity-100 transition-opacity"
+                    ></i>
+                  </div>
+                </a>
+
+                <!-- foto3 -->
+                <a
+                  href="https://unsplash.com/photos/a-black-and-white-photo-of-a-womans-face-tRlQA_triLk"
+                  target="_blank"
+                  class="block overflow-hidden rounded-xl aspect-square relative group"
+                >
+                  <img
+                    src="assets/images/foto3.jpg"
+                    alt="Foto karya Suhendro @satusphotograph"
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  />
+                  <div
+                    class="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-all duration-300 flex items-center justify-center"
+                  >
+                    <i
+                      class="fas fa-arrow-up-right-from-square text-white opacity-0 group-hover:opacity-100 transition-opacity"
+                    ></i>
+                  </div>
+                </a>
+
+                <!-- foto4 -->
+                <a
+                  href="https://unsplash.com/photos/a-man-and-a-woman-standing-next-to-each-other-DTFSi-tuuYo"
+                  target="_blank"
+                  class="block overflow-hidden rounded-xl aspect-square relative group"
+                >
+                  <img
+                    src="assets/images/foto4.jpg"
+                    alt="Foto karya Suhendro @satusphotograph"
+                    class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:scale-110 group-hover:grayscale-0"
+                  />
+                  <div
+                    class="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-all duration-300 flex items-center justify-center"
+                  >
+                    <i
+                      class="fas fa-arrow-up-right-from-square text-white opacity-0 group-hover:opacity-100 transition-opacity"
+                    ></i>
+                  </div>
+                </a>
+              </div>
+              <p class="text-xs text-secondary mt-3">
+                <i class="fas fa-camera text-primary mr-1"></i>
+                Karya fotografi asli — klik untuk melihat di Unsplash ·
+                <a
+                  href="https://unsplash.com/@satusphotograph"
+                  target="_blank"
+                  class="hover-link"
+                  >@satusphotograph</a
+                >
+              </p>
+            </div>
+          </div>
+
+          <!-- Kanan -->
+          <div
+            class="flex flex-col gap-6 reveal"
+            style="transition-delay: 0.15s"
+          >
+            <div
+              class="glow-card glass rounded-3xl p-6 border border-gray-800 hover:border-primary/30 flex-1"
+            >
+              <div
+                class="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center mb-4"
+              >
+                <i class="fas fa-book-open text-purple-400 text-xl"></i>
+              </div>
+              <h4 class="font-display text-xl font-bold text-white mb-3">
+                Membaca
+              </h4>
+              <p class="text-secondary text-sm leading-relaxed">
+                Buku teknologi, arsitektur sistem, dan pengembangan diri —
+                mendorong saya menjadi
+                <span class="text-white">lifelong learner</span> yang selalu
+                relevan dengan tren digital.
+              </p>
+            </div>
+            <div
+              class="glow-card glass rounded-3xl p-6 border border-gray-800 hover:border-primary/30 flex-1"
+            >
+              <div
+                class="w-12 h-12 rounded-xl bg-green-500/10 border border-green-500/20 flex items-center justify-center mb-4"
+              >
+                <i class="fas fa-mobile-alt text-green-400 text-xl"></i>
+              </div>
+              <h4 class="font-display text-xl font-bold text-white mb-3">
+                @mobile_srvice
+              </h4>
+              <p class="text-secondary text-sm leading-relaxed">
+                Founder jasa servis gadget online sejak 2020 — menggabungkan
+                keahlian teknis IT dengan entrepreneurship digital.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         CONTACT
+    ════════════════════════════════════════ -->
+    <section id="contact" class="py-28 relative grid-bg">
+      <div
+        class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10"
+      >
+        <div class="reveal">
+          <p
+            class="text-primary font-medium text-sm mb-3 tracking-widest uppercase"
+          >
+            Get In Touch
+          </p>
+          <h2
+            class="font-display text-4xl md:text-5xl font-bold text-white mb-6"
+          >
+            Mari <span class="gradient-text">Berkolaborasi</span>
+          </h2>
+          <p
+            class="text-secondary text-lg mb-12 max-w-xl mx-auto leading-relaxed"
+          >
+            Tertarik mendiskusikan proyek IT, arsitektur jaringan, atau
+            kebutuhan visual profesional? Saya siap membantu.
+          </p>
+          <div class="grid md:grid-cols-2 gap-5 max-w-xl mx-auto mb-10">
+            <a
+              href="mailto:purnomosuhendro30@gmail.com"
+              class="glow-card glass flex items-center gap-3 p-5 rounded-2xl border border-gray-800 hover:border-primary/40 text-left group min-w-0"
+            >
+              <div
+                class="w-11 h-11 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center flex-shrink-0"
+              >
+                <i class="fas fa-envelope text-primary text-sm"></i>
+              </div>
+              <div class="min-w-0 flex-1">
+                <p class="text-secondary text-xs mb-1">Email</p>
+                <p
+                  class="text-white text-xs font-medium group-hover:text-primary transition-colors break-all leading-relaxed"
+                >
+                  purnomosuhendro30@gmail.com
+                </p>
+              </div>
+            </a>
+            <a
+              href="https://wa.me/6282123410840"
+              target="_blank"
+              class="glow-card glass flex items-center gap-3 p-5 rounded-2xl border border-gray-800 hover:border-primary/40 text-left group min-w-0"
+            >
+              <div
+                class="w-11 h-11 rounded-xl bg-green-500/10 border border-green-500/20 flex items-center justify-center flex-shrink-0"
+              >
+                <i class="fab fa-whatsapp text-green-400 text-sm"></i>
+              </div>
+              <div class="min-w-0 flex-1">
+                <p class="text-secondary text-xs mb-1">Telepon / WhatsApp</p>
+                <p
+                  class="text-white text-xs font-medium group-hover:text-primary transition-colors"
+                >
+                  +62 821-2341-0840
+                </p>
+              </div>
+            </a>
+          </div>
+          <a
+            href="mailto:purnomosuhendro30@gmail.com"
+            class="inline-flex items-center gap-3 bg-primary text-dark px-8 py-4 rounded-full font-bold text-sm hover:bg-white transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-primary/20"
+          >
+            <i class="fas fa-paper-plane"></i> Kirim Pesan Sekarang
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FOOTER
+    ════════════════════════════════════════ -->
+    <footer class="py-10 border-t border-gray-800" style="background: #060b16">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <p class="font-display text-lg font-bold text-white mb-2">
+          Suhendro<span class="text-primary">.</span>
+        </p>
+        <p class="text-secondary text-sm mb-4">
+          IT Programmer Analyst · Network Engineer · Visual Storyteller
+        </p>
+        <p class="text-gray-600 text-xs">
+          &copy; 2025 Suhendro Purnomo. All rights reserved. · North Jakarta,
+          Indonesia
+        </p>
+      </div>
+    </footer>
+
+    <!-- Custom JS (load terakhir) -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
